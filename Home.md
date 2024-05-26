@@ -1,1 +1,1 @@
-Welcome to the Marvel-Ultimate-Alliance-4 wiki!![](https://ibb.co/DQMS8cQ)
+Welcome to the Marvel-Ultimate-Alliance-4 wiki!

@@ -1,1 +1,1 @@
-Welcome to the Marvel-Ultimate-Alliance-4 wiki!
+Welcome to the Marvel Ultimate Alliance-4 wiki!
